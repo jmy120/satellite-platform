@@ -1,0 +1,10 @@
+^C:\USERS\IVAN1\DESKTOP\SCSP_SOURCE\SIMPLE_GUI\CMAKELISTS.TXT
+setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Ivan1/Desktop/scsp_source/simple_gui -BC:/Users/Ivan1/Desktop/scsp_source/simple_gui --check-stamp-file C:/Users/Ivan1/Desktop/scsp_source/simple_gui/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

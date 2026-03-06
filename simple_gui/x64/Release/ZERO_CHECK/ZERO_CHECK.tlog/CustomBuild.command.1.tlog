@@ -1,0 +1,10 @@
+^C:\USERS\IVAN1\DESKTOP\SCSP_SOURCE\SIMPLE_GUI\CMAKEFILES\0E54B8547ABB7C519AC51EAF7697AFC4\GENERATE.STAMP.RULE
+setlocal
+D:\CMake\bin\cmake.exe -SC:/Users/Ivan1/Desktop/scsp_source/simple_gui -BC:/Users/Ivan1/Desktop/scsp_source/simple_gui --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Ivan1/Desktop/scsp_source/simple_gui/simple_gui.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
