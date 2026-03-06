@@ -21,3 +21,18 @@ Thumbs.db
 # Logs/temp 
 *.log 
 *.tmp
+ 
+# simple_gui generated artifacts 
+/simple_gui/.qt/ 
+/simple_gui/CMakeCache.txt 
+/simple_gui/CMakeFiles/ 
+/simple_gui/cmake_install.cmake 
+/simple_gui/Release/ 
+/simple_gui/x64/ 
+/simple_gui/*.sln 
+/simple_gui/*.vcxproj 
+/simple_gui/*.vcxproj.filters 
+/simple_gui/*_autogen/ 
+/simple_gui/*.dir/ 
+/simple_gui/ZERO_CHECK* 
+/simple_gui/ALL_BUILD*
